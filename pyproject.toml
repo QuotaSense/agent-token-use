@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quotasense-readers"
+version = "0.1.0"
+description = "Read-only parsers for AI coding agent logs. Token metadata only."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+quotasense-audit = "quotasense_readers.audit:main"
+
+[tool.setuptools]
+packages = ["quotasense_readers"]

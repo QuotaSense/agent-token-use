@@ -1,0 +1,10 @@
+{"timestamp": "2026-10-29T07:00:00.000Z", "type": "session_meta", "payload": {"id": "sess-cx-1", "cwd": "/home/x/proj-c"}}
+{"timestamp": "2026-10-29T07:00:00.000Z", "type": "turn_context", "payload": {"model": "gpt-a", "cwd": "/home/x/proj-c"}}
+{"timestamp": "2026-07-31T23:00:00.000Z", "type": "event_msg", "payload": {"type": "token_count", "info": {"total_token_usage": {"total_tokens": 50}, "last_token_usage": {"input_tokens": 40, "cached_input_tokens": 0, "cache_write_input_tokens": 0, "output_tokens": 10}}}}
+{"timestamp": "2026-10-29T07:01:00.000Z", "type": "event_msg", "payload": {"type": "token_count", "info": {"total_token_usage": {"total_tokens": 160}, "last_token_usage": {"input_tokens": 100, "cached_input_tokens": 60, "cache_write_input_tokens": 0, "output_tokens": 10}}, "rate_limits": {"primary": {"used_percent": 10.0, "window_minutes": 300, "resets_at": 1793270917}, "secondary": {"used_percent": 2.0, "window_minutes": 10080, "resets_at": 1793857717}, "plan_type": "plus"}}}
+{"timestamp": "2026-10-29T07:01:30.000Z", "type": "event_msg", "payload": {"type": "token_count", "info": null}}
+{"timestamp": "2026-10-29T07:01:31.000Z", "type": "token_usage_record", "payload": {"input_tokens": 100}}
+{"type": broken
+{"timestamp": "2026-10-29T07:00:00.000Z", "type": "turn_context", "payload": {"model": "gpt-b"}}
+{"timestamp": "2026-10-29T07:02:00.000Z", "type": "event_msg", "payload": {"type": "token_count", "info": {"total_token_usage": {"total_tokens": 400}, "last_token_usage": {"input_tokens": 200, "cached_input_tokens": 150, "cache_write_input_tokens": 0, "output_tokens": 40}}, "rate_limits": {"primary": {"used_percent": 10.0, "window_minutes": 300, "resets_at": 1793270917}, "secondary": {"used_percent": 2.0, "window_minutes": 10080, "resets_at": 1793857717}, "plan_type": "plus"}}}
+{"timestamp": "2026-10-29T07:03:00.000Z", "type": "event_msg", "payload": {"type": "token_count", "info": {"total_token_usage": {"total_tokens": 500}, "last_token_usage": {"input_tokens": 90, "cached_input_tokens": 80, "cache_write_input_tokens": 0, "output_tokens": 10}}}}
