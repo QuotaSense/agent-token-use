@@ -19,7 +19,7 @@ Also reads (newer, less tested): Aider, Amp, Antigravity, Cline, Codebuff, Conti
 ## Install
 
 ```
-pip install -e .
+pip install agent-token-use
 ```
 
 Python 3.10 or newer, no other dependencies.
