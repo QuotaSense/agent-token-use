@@ -4,7 +4,7 @@ import time
 import unittest
 from unittest import mock
 
-from quotasense_readers import aider, amp
+from agent_token_use import aider, amp
 
 from agent_fixtures import SECRET, ReaderCase, jsonl
 

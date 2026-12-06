@@ -8,7 +8,7 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-from quotasense_readers import store
+from agent_token_use import store
 
 import helpers
 

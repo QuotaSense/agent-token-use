@@ -1,7 +1,7 @@
 """Qwen Code reader: one row per model reply, cache net of input, no text stored, unchanged files skipped."""
 import unittest
 
-from quotasense_readers import qwen
+from agent_token_use import qwen
 
 from agent_fixtures import SECRET, ReaderCase, jsonl
 

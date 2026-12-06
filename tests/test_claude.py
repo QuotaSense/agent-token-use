@@ -7,7 +7,7 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-from quotasense_readers import claude, config, store
+from agent_token_use import claude, config, store
 
 FIX = Path(__file__).parent / "fixtures" / "claude"
 

@@ -1,6 +1,6 @@
 """pi and GitHub Copilot CLI readers: per-request rows, cache net of input, no text stored, tolerant of odd lines.
 Synthetic fixtures from the documented / assumed formats (quotasense/pi.py, quotasense/copilot.py docstrings)."""
-from quotasense_readers import copilot, pi
+from agent_token_use import copilot, pi
 
 from agent_fixtures import SECRET, ReaderCase, jsonl, sqlite_db
 

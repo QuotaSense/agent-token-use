@@ -5,7 +5,7 @@ import json
 import unittest
 from unittest import mock
 
-from quotasense_readers import cline, continue_dev, copilot_vscode, kilo, openclaw
+from agent_token_use import cline, continue_dev, copilot_vscode, kilo, openclaw
 
 from agent_fixtures import SECRET, ReaderCase, jsonl, sqlite_db
 from test_opencode import OC_SCHEMA, oc_assistant

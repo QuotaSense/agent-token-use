@@ -3,7 +3,7 @@ synthetic, written from ccusage's documented format). Usage only, no text stored
 import json
 import unittest
 
-from quotasense_readers import codebuff, junie, zcode
+from agent_token_use import codebuff, junie, zcode
 
 from agent_fixtures import SECRET, ReaderCase, jsonl, sqlite_db
 

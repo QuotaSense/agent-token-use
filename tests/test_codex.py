@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from quotasense_readers import codex, config, store
+from agent_token_use import codex, config, store
 
 FIX = Path(__file__).parent / "fixtures" / "codex"
 FORK = Path(__file__).parent / "fixtures" / "codex-fork"

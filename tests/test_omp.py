@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from quotasense_readers import config, omp, store
+from agent_token_use import config, omp, store
 
 import helpers
 

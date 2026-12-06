@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-from quotasense_readers import dsh, grok
+from agent_token_use import dsh, grok
 
 from agent_fixtures import SECRET, ReaderCase, jsonl, sqlite_db
 
@@ -125,7 +125,7 @@ class Endpoint(ReaderCase):
     """Provider = who bills the request: endpoint host first, then the route key, then the model name."""
 
     def test_endpoint_provider(self):
-        from quotasense_readers import hermes
+        from agent_token_use import hermes
         cases = {"https://openrouter.ai/api/v1": "openrouter", "https://api.deepseek.com": "deepseek",
                  "https://api.x.ai/v1": "xai", "https://dashscope-intl.aliyuncs.com/compatible-mode/v1": "qwen",
                  "https://llm.corp-gw.io/v1": "corp-gw.io", "https://api.foo.co.uk/v1": "foo.co.uk",
@@ -190,7 +190,7 @@ class Endpoint(ReaderCase):
         self.assert_no_text()
 
     def test_qwen_session_model_and_auth_type(self):
-        from quotasense_readers import qwen
+        from agent_token_use import qwen
         rec = lambda uid, model: {"uuid": uid, "sessionId": "s", "timestamp": "2026-11-10T08:00:0%sZ" % uid[-1],
                                   "type": "assistant", "model": model, "usageMetadata": {"promptTokenCount": 5}}
         jsonl(self.tmp / "q" / "p" / "chats" / "s.jsonl", [

@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 
-from quotasense_readers import config
+from agent_token_use import config
 
 
 def load_config(d, **values):

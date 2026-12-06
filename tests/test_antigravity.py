@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from unittest import mock
 
-from quotasense_readers import antigravity, config, store
+from agent_token_use import antigravity, config, store
 
 from helpers import no_logs_config
 

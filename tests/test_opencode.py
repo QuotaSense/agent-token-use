@@ -3,7 +3,7 @@ import json
 import os
 import unittest
 
-from quotasense_readers import goose, opencode
+from agent_token_use import goose, opencode
 
 from agent_fixtures import SECRET, ReaderCase, sqlite_db
 

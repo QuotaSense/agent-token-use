@@ -1,7 +1,7 @@
 """Audit CLI: print per-agent token totals from the local logs of the agents found on this machine.
 
 Read-only. Logs are parsed into a throwaway in-memory database; nothing is written and nothing leaves the machine.
-    quotasense-audit [--since YYYY-MM-DD] [--agent NAME ...] [--json]
+    agent-token-use [--since YYYY-MM-DD] [--agent NAME ...] [--json]
 """
 import argparse
 import json
@@ -35,7 +35,7 @@ def audit(cfg, agents=None):
 
 
 def main(argv=None):
-    ap = argparse.ArgumentParser(prog="quotasense-audit", description=__doc__.split("\n\n")[0])
+    ap = argparse.ArgumentParser(prog="agent-token-use", description=__doc__.split("\n\n")[0])
     ap.add_argument("--since", default="1970-01-01", help="ignore log lines before this date (default %(default)s)")
     ap.add_argument("--agent", action="append", choices=sorted(READERS), help="only this agent (repeatable)")
     ap.add_argument("--json", action="store_true", help="print JSON")

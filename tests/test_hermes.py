@@ -9,7 +9,7 @@ import unittest
 import unittest.mock
 from pathlib import Path
 
-from quotasense_readers import config, hermes, store
+from agent_token_use import config, hermes, store
 
 import helpers
 
