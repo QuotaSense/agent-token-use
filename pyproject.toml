@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,9 +7,18 @@ name = "agent-token-use"
 version = "0.1.0"
 description = "Read-only parsers for AI coding agent logs. Token metadata only."
 readme = "README.md"
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "TonkaTuff Pty Ltd" }]
+keywords = ["claude-code", "codex", "tokens", "usage", "ai-agents"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent", "Environment :: Console"]
 requires-python = ">=3.10"
 dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/QuotaSense/agent-token-use"
+Issues = "https://github.com/QuotaSense/agent-token-use/issues"
+QuotaSense = "https://quotasense.com"
 
 [project.scripts]
 agent-token-use = "agent_token_use.audit:main"
